@@ -69,7 +69,7 @@ def _add_default_data():
     create_product("Bread", 20)
     create_product("Butter", 62)
     create_product("Milk", 32)
-    create_product("Eggs", 45)
+    create_product("Eggs", 50)
 
 
 def _print_all_data():
